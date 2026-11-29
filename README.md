@@ -1,105 +1,23 @@
-<div align="center">
+# Rahul Shakya
 
-# ⚡ Rahul Shakya
-### AI Engineer • Full Stack Developer • ML Enthusiast
+**BCA student · Full-stack development and applied machine learning · Jaipur, India**
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=24&duration=3000&pause=1000&color=00C2FF&center=true&vCenter=true&width=700&lines=AI+Engineer+%7C+Machine+Learning+Developer;Full+Stack+Developer+%7C+MERN+Stack;Building+Scalable+AI+Powered+Applications;Always+Learning+%26+Building+Something+New" />
+I build web applications with React, Node.js, and FastAPI, and use Python to explore machine learning and computer vision. I’m open to Full Stack Developer and AI/ML internships.
 
-</div>
+## Full-stack projects
 
----
+| Project | What it does | Stack |
+| --- | --- | --- |
+| [Rsmart](https://github.com/rahulshkya/Rsmart) | Product management app with create, read, update, and delete workflows | React, FastAPI, PostgreSQL |
+| [Wander Lust](https://github.com/rahulshkya/Wonderlust-rental-website) | Rental-listing web app built with my team at a hackathon | JavaScript, Bootstrap, Express, MongoDB |
+| [Full-stack Todo App](https://github.com/rahulshkya/fullstack-todo-app) | Task manager with user authentication and persistent storage | React, FastAPI, SQLite |
 
-## 🚀 About Me
-Hi, I'm **Rahul Shakya**, a passionate **AI Engineer & Full Stack Developer** from India 🇮🇳
+## AI and machine learning projects
 
-I love building **intelligent systems, scalable web applications, and end-to-end ML products**.
+| Project | What it does |
+| --- | --- |
+| [PredictaLab](https://github.com/rahulshkya/predictaLab) | Loan prediction project with custom ML implementations, model selection, a FastAPI prediction API, and a React frontend |
+| [AI Realtime Gym Coach](https://github.com/rahulshkya/AI-Realtime-GYM-Coach) | Computer vision project for real-time exercise coaching |
+| [SmartCart Clustering](https://github.com/rahulshkya/smartcart-clustring) | Notebook project exploring retail customer segmentation with clustering |
 
-Currently focused on combining **Machine Learning + Full Stack Development + AI Deployment** to build real-world impactful solutions.
-
-- 🔭 Currently working on **SmartCart Clustering System**
-- 🌱 Learning **Deep Learning • Neural Networks • Generative AI**
-- 💡 Interested in **AI Products, FastAPI, MLOps, MERN**
-- 🤝 Open to **Open Source & AI collaborations**
-- 📫 Email: **rahulshaky9653@gmail.com**
-
----
-
-## 🛠 Tech Stack
-
-### 💻 Programming Languages
-<p>
-  <img src="https://skillicons.dev/icons?i=python,javascript,c,java" />
-</p>
-
-### 🌐 Full Stack Development
-<p>
-  <img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb,mysql,html,css,tailwind" />
-</p>
-
-### 🤖 AI / ML Stack
-<p>
-  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Seaborn-444876?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
-</p>
-
-### ⚙ Tools
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,linux" />
-</p>
-
----
-
-## 🚀 Featured Project
-### 🛒 SmartCart Clustering System
-An intelligent ML-based customer segmentation project using clustering algorithms for smart retail insights.
-
-🔗 **Project Link:**  
-https://github.com/rahulshkya/smartcart-clustring
-
----
-
-## 📊 GitHub Analytics
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=rahulshkya&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"/>
-  
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rahulshkya&layout=compact&theme=tokyonight&hide_border=true"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=rahulshkya&theme=tokyonight&hide_border=true"/>
-</p>
-
----
-
-## 🌐 Connect With Me
-<p>
-<a href="https://linkedin.com/in/rahul-shakya">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin"/>
-</a>
-
-<a href="https://instagram.com/rahul.shky">
-  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
-</a>
-
-<a href="mailto:rahulshaky9653@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-</p>
-
----
-
-## 📄 Resume
-📌 **Explore My Experience:**  
-https://drive.google.com/file/d/1YXT5qaGx0iFU-2Ys7oqkBvUJe50-myWF/view
-
----
-
-<div align="center">
-
-### ⭐ “Building AI that solves real-world problems.”
-
-</div>
+[LinkedIn](https://www.linkedin.com/in/rahul-shakya) · [Email](mailto:rahulshaky9653@gmail.com)
